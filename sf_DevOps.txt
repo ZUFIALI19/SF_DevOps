@@ -1,1 +1,1 @@
-Today we are discussing  on git operations in salesforce devops .
+Salesforce DevOps 2.0
