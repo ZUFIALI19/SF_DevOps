@@ -1,1 +1,1 @@
-Today we are discussing  on git operations.
+Today we are discussing  on git operations in salesforce devops .
