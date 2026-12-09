@@ -82,4 +82,4 @@ public with sharing class Techzy {
     }
 }
 
-//sample apex class created by zufi 
+//sample apex class created by zufi ali
