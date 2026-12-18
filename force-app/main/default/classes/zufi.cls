@@ -3,5 +3,5 @@ public with sharing class zufi {
 
     }
 }
-//Techzy consulting services 
+//salesforce DevOps training on git opertions
 
