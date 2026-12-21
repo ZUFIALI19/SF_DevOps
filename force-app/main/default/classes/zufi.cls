@@ -3,5 +3,5 @@ public with sharing class zufi {
 
     }
 }
-//salesforce DevOps training on git opertions
+//salesforce DevOps training on git opertions 
 
