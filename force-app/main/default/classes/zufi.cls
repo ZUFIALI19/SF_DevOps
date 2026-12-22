@@ -4,4 +4,4 @@ public with sharing class zufi {
     }
 }
 //salesforce DevOps training on git opertions
-//Techzy consulting
+//now i'am performing cherry-pick from github desktop
